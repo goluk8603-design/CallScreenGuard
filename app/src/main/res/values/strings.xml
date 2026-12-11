@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Call Screen Guard</string>
+    <string name="admin_description">Incoming call ring hone par screen ko direct lock karne ke liye zaroori hai.</string>
+</resources>

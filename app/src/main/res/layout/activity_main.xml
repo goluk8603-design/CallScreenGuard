@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Call Screen Guard"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="24dp" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/switchEnable"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Auto Screen Off / Lock Enable"
+            android:textSize="18sp"
+            android:padding="12dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#CCCCCC"
+            android:layout_marginVertical="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Locking Mode Chunein:"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="10dp" />
+
+        <RadioGroup
+            android:id="@+id/radioGroupMode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/radioProximity"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Mode 1: Proximity Sensor (Pocket / Ear par screen off)"
+                android:textSize="15sp"
+                android:padding="8dp" />
+
+            <RadioButton
+                android:id="@+id/radioAdminLock"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Mode 2: Direct Lock (Call ring hote hi screen lock)"
+                android:textSize="15sp"
+                android:padding="8dp"
+                android:layout_marginTop="8dp" />
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btnGrantAdmin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Device Admin Permission Active Karein"
+            android:layout_marginTop="20dp" />
+
+        <Button
+            android:id="@+id/btnBatterySettings"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. HyperOS / Battery Restriction Hatayein"
+            android:layout_marginTop="12dp" />
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Status: Inactive"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"
+            android:gravity="center" />
+
+    </LinearLayout>
+</ScrollView>
